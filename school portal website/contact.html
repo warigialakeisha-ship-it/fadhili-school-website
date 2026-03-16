@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="school.css">
+    <title>Document</title>
+</head>
+<body>
+<nav>
+    <header>FADHILI SCHOOL</header>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+    <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav> 
+<header>Fadhili School Contact</header>
+
+    <main>
+        <h2>Send Us a Message</h2>
+
+        <form action="#" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="student-id">Student ID</label>
+            <input type="text" id="student-id" name="student-id" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="contact-info">
+            <h3>School Information</h3>
+            <p><strong>Address:</strong> 123 Fadhili Road, Nairobi, Kenya</p>
+            <p><strong>Phone:</strong> +254 700 123 456</p>
+            <p><strong>Office Hours:</strong> Mon-Fri: 8:00 AM – 5:00 PM</p>
+        </div>
+    </main>
+
+
+
+</body>
+  <script>const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.querySelector('.nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    navList.classList.toggle('active');
+    mobileMenu.classList.toggle('active'); // adds animation
+});</script>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="./images/icons8-school-16.png" type="image/x-icon">
+       <link rel="stylesheet" href="school.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+    <header>FADHILI SCHOOL</header>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+    <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<h1>Weekly Class Schedule</h1>
+
+<table>
+
+<tr>
+<th>Time</th>
+<th>Monday</th>
+<th>Tuesday</th>
+<th>Wednesday</th>
+<th>Thursday</th>
+<th>Friday</th>
+</tr>
+
+<tr>
+<td>8:00am-10:00am</td>
+<td>Cybersecurity</td>
+<td>AI and Machine learning</td>
+<td>Programming</td>
+<td>Computer Networks</td>
+<td>Operating Systems</td>
+</tr>
+
+<tr>
+<td>10:00am- 12:00noon</td>
+<td>Programming</td>
+<td>Computer Networks</td>
+<td>Full Stack Dev</td>
+<td>Cybersecurity</td>
+<td>Web Development</td>
+</tr>
+
+<tr>
+<td>12:00-2.00pm</td>
+<td>Database Systems</td>
+<td>Programming</td>
+<td>Artificial Intelligence</td>
+<td>Computer Networks</td>
+<td>Data Structures</td>
+</tr>
+
+<tr>
+<td>2:00pm-4:00pm</td>
+<td>Web Development</td>
+<td>Data structures</td>
+<td>Fullstack Development</td>
+<td>Programming</td>
+<td>Database Systems</td>
+</tr>
+
+</table>
+
+
+<footer>
+    <p>&copy; 2024 Fadhili School. All rights reserved.</p>
+</footer>
+
+
+
+</body>
+  <script>const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.querySelector('.nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    navList.classList.toggle('active');
+    mobileMenu.classList.toggle('active'); // adds animation
+});</script>
+</html>

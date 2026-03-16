@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="./images/icons8-school-16.png" type="image/x-icon">
+      <link rel="stylesheet" href="school.css">
+    <title>Fadhili School</title>
+</head>
+<body>
+<nav>
+    <header>FADHILI SCHOOL</header>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+    <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+<h1>Meet Our Teachers</h1>
+
+<div class="teachers-container">
+
+  <div class="teacher-card">
+    <img src="./images/teacher-1.jpg" alt="Teacher 1">
+    <div class="teacher-info">
+      <div class="teacher-name">Ms.Davis</div>
+      <div class="teacher-subject">Cybersecurity</div>
+      <div class="teacher-bio">Teaches students how to protect computer systems and networks from cyber threats. Focuses on ethical hacking, data protection, and security best practices.</div>
+    </div>
+  </div>
+
+  <div class="teacher-card">
+    <img src="./images/teacher-2.jpg" alt="Teacher 2">
+    <div class="teacher-info">
+      <div class="teacher-name">Mr. Smith</div>
+      <div class="teacher-subject">Introduction to Programming</div>
+      <div class="teacher-bio">Introduces students to the fundamentals of programming, including basic coding concepts, problem-solving techniques, and logical thinking. Students learn how to write simple programs and understand how software is developed.</div>
+    </div>
+  </div>
+
+  <div class="teacher-card">
+    <img src="./images/teacher-3.jpg" alt="Teacher 3">
+    <div class="teacher-info">
+      <div class="teacher-name">Mr. Johnson</div>
+      <div class="teacher-subject">Web Development</div>
+      <div class="teacher-bio">Guides students in building modern websites using HTML, CSS, JavaScript, and other web technologies. Emphasizes responsive design and user-friendly interfaces.</div>
+    </div>
+  </div>
+
+  <div class="teacher-card">
+    <img src="./images/teacher-4.jpg" alt="Teacher 4">
+    <div class="teacher-info">
+      <div class="teacher-name">Mr. Brown</div>
+      <div class="teacher-subject">AI and Machine Learning</div>
+      <div class="teacher-bio">Introduces students to artificial intelligence concepts and machine learning techniques used to build smart systems that can learn from data.</div>
+    </div>
+  </div>
+
+  <div class="teacher-card">
+    <img src="./images/teacher-5.jpg" alt="Teacher 5">
+    <div class="teacher-info">
+      <div class="teacher-name">Dr.Wilson</div>
+      <div class="teacher-subject">Computer Networks</div>
+      <div class="teacher-bio">Explains how computers communicate and share information through networks. Covers networking protocols, infrastructure, and troubleshooting.</div>
+    </div>
+  </div>
+
+<div class="teacher-card">
+    <img src="./images/teacher-6.jpg" alt="Teacher 6">
+    <div class="teacher-info">
+      <div class="teacher-name">Dr. Taylor</div>
+      <div class="teacher-subject">Data Structures</div>
+      <div class="teacher-bio">Teaches how data is organized and managed efficiently using structures such as arrays, linked lists, stacks, queues, and trees.</div>
+    </div>
+  </div>
+  <div class="teacher-card">
+    <img src="./images/teacher-7.jpg" alt="Teacher 7">
+    <div class="teacher-info">
+      <div class="teacher-name">Mr. Anderson</div>
+      <div class="teacher-subject">Operating Systems</div>
+      <div class="teacher-bio">Helps students understand how operating systems manage hardware, processes, memory, and files to keep computers running efficiently..</div>
+    </div>
+  </div>
+
+  <div class="teacher-card">
+    <img src="./images/teacher-8.jpg" alt="Teacher 8">
+    <div class="teacher-info">
+      <div class="teacher-name">Dr. Lee</div>
+      <div class="teacher-subject">Full Stack Development</div>
+      <div class="teacher-bio">Trains students to develop complete web applications by working on both front-end interfaces and back-end systems.</div>
+    </div>
+  </div>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+  <script>const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.querySelector('.nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    navList.classList.toggle('active');
+    mobileMenu.classList.toggle('active'); // adds animation
+});</script>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="./images/icons8-school-16.png" type="image/x-icon">
+      <link rel="stylesheet" href="school.css">
+      <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Courses - Fadhili School</title>
+</head>
+<body>
+<nav>
+    <div class="nav-container">
+      <header>FADHILI SCHOOL</header>
+      <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+<h1>Courses Offered at Fadhili School</h1>
+
+<table>
+<tr>
+<th>Course Code</th>
+<th>Course Name</th>
+<th>Instructor</th>
+<th>Credits</th>
+</tr>
+
+<tr>
+<td>CS101</td>
+<td>Introduction to Programming</td>
+<td>Mr. Smith</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>CS102</td>
+<td>Web Development</td>
+<td>Ms. Johnson</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>CS103</td>
+<td>AI and Machine Learning</td>
+<td>Mr. Brown</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>CS104</td>
+<td>Computer Networks</td>
+<td>Dr. Wilson</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>CS105</td>
+<td>Data Structures</td>
+<td>Dr. Taylor</td>
+<td>4</td>
+</tr>
+
+<tr>
+<td>CS106</td>
+<td>Operating Systems</td>
+<td>Mr. Anderson</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>CS107</td>
+<td>Full Stack Development</td>
+<td>Dr. Lee</td>
+<td>3</td>
+</tr>
+
+<tr>
+<td>CS108</td>
+<td>Cybersecurity Basics</td>
+<td>Ms. Davis</td>
+<td>3</td>
+</tr>
+
+</table>
+
+
+
+
+<footer>
+    <footer>
+    <p>&copy; 2024 Fadhili School. All rights reserved.</p>
+</footer>
+</footer>
+
+
+
+
+
+
+
+</body>
+  <script>const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.querySelector('.nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    navList.classList.toggle('active');
+    mobileMenu.classList.toggle('active'); // adds animation
+});</script>
+
+</html>

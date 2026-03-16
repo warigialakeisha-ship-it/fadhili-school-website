@@ -1,0 +1,448 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  width: 100%;
+  bottom: 0;
+}
+/* Banner Section */
+.banner {
+  position: relative;
+  text-align: center;
+  color: white;
+  height: 400px;
+  overflow: hidden;
+  clear: both;
+  background: url("./images/school-banner.jpg");
+  background-size: cover;
+  opacity: 0.9;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("./images/school-banner.jpg");
+
+  background-size: contain;
+  background-position: center;
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* Semi-transparent overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* 50% black overlay */
+  z-index: 1;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2; /* above overlay */
+  padding: 20px;
+  border-radius: 5px;
+  font-size: 25px;
+  color: white;
+}
+.banner-text h1{
+  color: white;
+  font-size: 40px;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  background-color: #161a1b;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between; /* header left, hamburger right */
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+nav header {
+  font-size: 1.8rem;
+  font-weight: bold italic;
+  color: white;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* Hamburger */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.menu-toggle .bar {
+  height: 3px;
+  width: 20px;
+  background-color: white;
+  margin: 2px 0;
+  transition: 0.3s;
+  transform-origin: center;
+}
+
+/* Hamburger animation to X */
+.menu-toggle.active .bar:nth-child(1) {
+  transform: rotate(45deg) ;
+}
+.menu-toggle.active .bar:nth-child(2) {
+  opacity: 0;
+}
+.menu-toggle.active .bar:nth-child(3) {
+  transform: rotate(-45deg) ;
+}
+
+/* Desktop Menu */
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list li {
+  margin: 0 20px;
+}
+
+.nav-list li a {
+  color: white;
+  text-decoration: none;
+  padding: 20px 0;
+  display: block;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.nav-list li a:hover {
+  color: blanchedalmond;
+  transform: scale(1.1);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  /* Slide-down mobile menu */
+  .nav-list {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    background-color: #161a1b;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .nav-list.active {
+    max-height: 500px; /* adjust if you have more links */
+  }
+
+  .nav-list li {
+    margin: 15px 0;
+  }
+
+  .nav-list li a {
+    padding: 15px 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  nav header {
+    font-size: 1.5rem; /* shrink header on mobile */
+  }
+}
+/* Header below the nav bar */
+header {
+  background-color: #161a1b; /* light gray background */
+  text-align: center; /* center the text */
+  padding: 10px 20px; /* space above and below */
+  font-size: 2.5rem; /* big text */
+  font-weight: bold italic; /* make it bold */
+  color: white;
+  letter-spacing: 3px; /* spacing between letters */
+}
+/* about section */
+.about {
+  background: white;
+  padding: 30px;
+  margin: 40px auto;
+  width: 75%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-left: 6px solid black;
+}
+
+.about h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.about p {
+  line-height: 1.6;
+  color: #333;
+}
+/* Announcements */
+.announcements {
+  padding: 40px;
+  background-color: #f4f4f4;
+  text-align: center;
+}
+
+/* Card Container */
+.announcement-card {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 70%;
+  border-radius: 8px;
+  border-left: 6px solid #12161b;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+/* Card Title */
+.announcement-card h3 {
+  color: black;
+  font-family: "Times New Roman", Times, serif;
+  margin-bottom: 10px;
+}
+
+/* Card Text */
+.announcement-card p {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Hover Effect */
+.announcement-card:hover {
+  transform: translateY(-5px);
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #2c3e50;
+}
+
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+}
+
+th {
+  background-color: #2c3e50;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tr:hover {
+  background-color: #e6f2ff;
+}
+
+/* ===== Responsive adjustments ===== */
+@media (max-width: 1024px) {
+  .card-content {
+    grid-template-columns: repeat(2, 1fr); /* 2 items per row for tablets */
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card-content {
+    grid-template-columns: 1fr; /* 1 item per row on mobile */
+  }
+}
+
+/* TEACHERS CARDS */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.teachers-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.teacher-card {
+  background-color: #fff;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.teacher-card:hover {
+  transform: translateY(-5px);
+}
+
+.teacher-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.teacher-info {
+  padding: 15px;
+}
+
+.teacher-name {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.teacher-subject {
+  color: #555;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.teacher-bio {
+  font-size: 0.9em;
+  color: #333;
+}
+main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2c3e50;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            resize: vertical;
+        }
+
+        textarea {
+            min-height: 120px;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        button:hover {
+            background-color: #34495e;
+        }
+
+        .contact-info {
+            margin-top: 40px;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h3 {
+            margin-top: 0;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                font-size: 1.5rem;
+            }
+
+            button {
+                width: 100%;
+            }

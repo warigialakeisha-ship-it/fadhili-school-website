@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./images/icons8-school-16.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="school.css" />
+    <title>School-Portal Home</title>
+  </head>
+
+  <body>
+    <nav>
+    <div class="nav-container">
+      <header>FADHILI SCHOOL</header>
+      <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="teachers.html">Teachers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+    <!-- Banner Image -->
+    <section class="banner">
+      <div class="overlay"></div>
+      <img src="./images/school-banner.jpg" alt="School Building" class="banner-img">
+      <div class="banner-text">
+        <h1>Welcome To Our School Portal</h1>
+        <p>Explore courses, schedules, teachers, and more.</p>
+      </div>
+    </section>
+    <section class="about">
+      <h2>About Fadhili School</h2>
+      <p>
+        Fadhili School is committed to providing quality education and creating
+        a supportive learning environment for all students. Our goal is to
+        develop confident, responsible, and knowledgeable learners who are
+        prepared for the future. We offer modern learning facilities,
+        experienced teachers, and a wide range of academic and extracurricular
+        activities.
+      </p>
+    </section>
+
+    <!-- Announcements -->
+    <section class="announcements">
+      <h2>Latest Announcements</h2>
+
+      <div class="announcement-card">
+        <h3>Midterm Exams</h3>
+        <p>
+          Midterm exams start next week. Students are advised to prepare early.
+        </p>
+      </div>
+
+      <div class="announcement-card">
+        <h3>New Computer Lab</h3>
+        <p>Our school has officially opened a new computer lab for students.</p>
+      </div>
+
+      <div class="announcement-card">
+        <h3>Sports Day</h3>
+        <p>
+          Sports day will take place on Friday. All students should participate.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2024 Fadhili School. All rights reserved.</p>
+    </footer>
+  </body>
+  
+  <script>const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.querySelector('.nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    navList.classList.toggle('active');
+    mobileMenu.classList.toggle('active'); // adds animation
+});</script>
+</html>

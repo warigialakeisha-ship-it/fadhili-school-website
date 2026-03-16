@@ -1,33 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="shortcut icon" href="./images/icons8-school-16.png" type="image/x-icon">
-       <link rel="stylesheet" href="school.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./images/icons8-school-16.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="school.css" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <nav>
-    <header>FADHILI SCHOOL</header>
-    <div class="menu-toggle" id="mobile-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-    </div>
-    <ul class="nav-list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="courses.html">Courses</a></li>
-        <li><a href="schedule.html">Schedule</a></li>
-        <li><a href="teachers.html">Teachers</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+      <div class="nav-container">
+        <header>FADHILI SCHOOL</header>
+        <div class="menu-toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="teachers.html">Teachers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
 
 <h1>Weekly Class Schedule</h1>
 
-<table>
+<table class="schedule-table">
 
+<thead>
 <tr>
 <th>Time</th>
 <th>Monday</th>
@@ -36,58 +43,57 @@
 <th>Thursday</th>
 <th>Friday</th>
 </tr>
+</thead>
 
 <tr>
-<td>8:00am-10:00am</td>
-<td>Cybersecurity</td>
-<td>AI and Machine learning</td>
-<td>Programming</td>
-<td>Computer Networks</td>
-<td>Operating Systems</td>
+<td data-label="Time">8:00am-10:00am</td>
+<td data-label="Monday">Cybersecurity</td>
+<td data-label="Tuesday">AI and Machine Learning</td>
+<td data-label="Wednesday">Programming</td>
+<td data-label="Thursday">Computer Networks</td>
+<td data-label="Friday">Operating Systems</td>
 </tr>
 
 <tr>
-<td>10:00am- 12:00noon</td>
-<td>Programming</td>
-<td>Computer Networks</td>
-<td>Full Stack Dev</td>
-<td>Cybersecurity</td>
-<td>Web Development</td>
+<td data-label="Time">10:00am-12:00pm</td>
+<td data-label="Monday">Programming</td>
+<td data-label="Tuesday">Computer Networks</td>
+<td data-label="Wednesday">Full Stack Dev</td>
+<td data-label="Thursday">Cybersecurity</td>
+<td data-label="Friday">Web Development</td>
 </tr>
 
 <tr>
-<td>12:00-2.00pm</td>
-<td>Database Systems</td>
-<td>Programming</td>
-<td>Artificial Intelligence</td>
-<td>Computer Networks</td>
-<td>Data Structures</td>
+<td data-label="Time">12:00pm-2:00pm</td>
+<td data-label="Monday">Database Systems</td>
+<td data-label="Tuesday">Programming</td>
+<td data-label="Wednesday">Artificial Intelligence</td>
+<td data-label="Thursday">Computer Networks</td>
+<td data-label="Friday">Data Structures</td>
 </tr>
 
 <tr>
-<td>2:00pm-4:00pm</td>
-<td>Web Development</td>
-<td>Data structures</td>
-<td>Fullstack Development</td>
-<td>Programming</td>
-<td>Database Systems</td>
+<td data-label="Time">2:00pm-4:00pm</td>
+<td data-label="Monday">Web Development</td>
+<td data-label="Tuesday">Data Structures</td>
+<td data-label="Wednesday">Fullstack Development</td>
+<td data-label="Thursday">Programming</td>
+<td data-label="Friday">Database Systems</td>
 </tr>
 
 </table>
 
+    <footer>
+      <p>&copy; 2024 Fadhili School. All rights reserved.</p>
+    </footer>
+  </body>
+  <script>
+    const mobileMenu = document.getElementById("mobile-menu");
+    const navList = document.querySelector(".nav-list");
 
-<footer>
-    <p>&copy; 2024 Fadhili School. All rights reserved.</p>
-</footer>
-
-
-
-</body>
-  <script>const mobileMenu = document.getElementById('mobile-menu');
-const navList = document.querySelector('.nav-list');
-
-mobileMenu.addEventListener('click', () => {
-    navList.classList.toggle('active');
-    mobileMenu.classList.toggle('active'); // adds animation
-});</script>
+    mobileMenu.addEventListener("click", () => {
+      navList.classList.toggle("active");
+      mobileMenu.classList.toggle("active"); // adds animation
+    });
+  </script>
 </html>
